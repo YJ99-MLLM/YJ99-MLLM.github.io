@@ -43,9 +43,6 @@ Welcome to my academic homepage! I am currently pursuing my Ph.D. as a jointly t
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='NeurIPs.png' alt="ATI-VLA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[ATI-VLA: Action-Centric Predictive Vision–Language–Action Models via Actionable Alignment Then Adaptive Injection](http://arxiv.org/abs/2610.01741)
-
-
 <strong style="color: #c62828;">Yijie Zhu</strong>, Rui Shao, Jie He, Wei Li, Bo Zhao, Yelin Wang, Xiaochen Yuan, Tao Tan, Miao Zhang, Xiaojiang Peng, Zitong Yu
 
 **NeurIPS (CCF A Conference)**
@@ -55,8 +52,6 @@ Welcome to my academic homepage! I am currently pursuing my Ph.D. as a jointly t
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAFFC 2026</div><img src='mi-intro-taffc.png' alt="Uni-EmoAgent" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-
-[Uni-EmoAgent: A Unified Multi-Agent Framework for Affective Understanding and Art-Oriented Emotional Image Generation](https://doi.org/10.1109/TAFFC.2026.3725184)
 
 Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*</sup>, Zijia Song, Hui Ma, Zeheng Wang, Zitong Yu, Fei Ma, Qi Tian
 
@@ -70,8 +65,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2026</div><img src='UniEmo.png' alt="UniEmo" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[UniEmo: Unifying emotional understanding and generation with learnable expert queries](https://arxiv.org/abs/2507.23372)
-
 <strong style="color: #c62828;">Yijie Zhu</strong>, Lingsen Zhang, Zitong Yu, Rui Shao, Tao Tan, Liqiang Nie
 
 **IEEE Transactions on Image Processing (CCF A Journal)**
@@ -80,8 +73,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026, Oral</div><img src='AAAI 2026.png' alt="H-GAR" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-
-[H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation](https://arxiv.org/pdf/2511.17079)
 
 <strong style="color: #c62828;">Yijie Zhu</strong>, Rui Shao, Ziyang Liu, Jie He, Jizhihui Liu, Jiuru Wang, Zitong Yu
 
@@ -92,7 +83,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2025</div><img src='ACM MM 2025.png' alt="EmoSym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[EmoSym: A Symbiotic Framework for Unified Emotional Understanding and Generation via Latent Reasoning](https://dl.acm.org/doi/abs/10.1145/3746027.3754549)
 
 <strong style="color: #c62828;">Yijie Zhu</strong>, Yibo Lyu, Zitong Yu, Rui Shao, Kaiyang Zhou, Liqiang Nie
 
@@ -103,7 +93,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IVC 2023</div><img src='BF3D.png' alt="BF3D" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[BF3D: Bi-directional fusion 3D detector with semantic sampling and geometric mapping](https://www.sciencedirect.com/science/article/abs/pii/S0262885623002093)
 
 <strong style="color: #c62828;">Yijie Zhu</strong>, Jingming Xie, Moyun Liu, Lei Yao, Youping Chen
 
@@ -114,7 +103,7 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='detlavla.png' alt="DeltaVLA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[DeltaVLA: Prior-Guided Vision-Language-Action Models via World Knowledge Variation](https://arxiv.org/pdf/2603.08361)
+
 
 <strong style="color: #c62828;">Yijie Zhu</strong>, Jie He, Rui Shao, Kaishen Yuan, Tao Tan, Xiaochen Yuan, Zitong Yu
 
@@ -124,7 +113,7 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='prowamv3.png' alt="Learning to Use Imagination" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Learning to Use Imagination: Progress-Conditioned Future Utilization for World Action Models](https://arxiv.org/abs/2609.06578)
+
 
 <strong style="color: #c62828;">Yijie Zhu</strong>, Zitong Yu, Wei Li, Hui Ma, Wen Li, Rui Shao, Liqiang Nie
 
@@ -136,7 +125,7 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='ICLR 2026.png' alt="CoEmoGen" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[CoEmoGen: Towards Semantically-Coherent and Scalable Emotional Image Content Generation](https://arxiv.org/pdf/2508.03535?)
+
 
 Kaishen Yuan, Yuting Zhang, Shang Gao, <strong style="color: #c62828;">Yijie Zhu</strong>, Wenshuo Chen, Yutao Yue
 
@@ -147,7 +136,7 @@ Kaishen Yuan, Yuting Zhang, Shang Gao, <strong style="color: #c62828;">Yijie Zhu
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2025</div><img src='PUMA.png' alt="Puma" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Puma: Layer-pruned language model for efficient unified multimodal retrieval with modality-adaptive learning](https://dl.acm.org/doi/pdf/10.1145/3746027.3755029)
+
   
 Yibo Lyu, Rui Shao, Gongwei Chen, <strong style="color: #c62828;">Yijie Zhu</strong>, Weili Guan, Liqiang Nie
 
@@ -158,7 +147,7 @@ Yibo Lyu, Rui Shao, Gongwei Chen, <strong style="color: #c62828;">Yijie Zhu</str
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TITS 2024</div><img src='MENet.png' alt="MENet" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[MENet: Multi-modal mapping enhancement network for 3D object detection in autonomous driving](https://ieeexplore.ieee.org/abstract/document/10510171/)
+
 
 Moyun Liu, Youping Chen, Jingming Xie<sup>†</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>†</sup>, Yang Zhang, Lei Yao, Zhenshan Bing, Genghang Zhuang, Kai Huang, Joey Tianyi Zhou
 

@@ -97,7 +97,8 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <strong style="color: #c62828;">Yijie Zhu</strong>, Jingming Xie, Moyun Liu, Lei Yao, Youping Chen
 
 **Image and Vision Computing (CCF C Journal)**
-
+</div>
+</div>
 
 
 

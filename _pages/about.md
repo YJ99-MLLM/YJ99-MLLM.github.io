@@ -97,28 +97,9 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <strong style="color: #c62828;">Yijie Zhu</strong>, Jingming Xie, Moyun Liu, Lei Yao, Youping Chen
 
 **Image and Vision Computing (CCF C Journal)**
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='detlavla.png' alt="DeltaVLA" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
 
 
 
-<strong style="color: #c62828;">Yijie Zhu</strong>, Jie He, Rui Shao, Kaishen Yuan, Tao Tan, Xiaochen Yuan, Zitong Yu
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='prowamv3.png' alt="Learning to Use Imagination" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-
-
-<strong style="color: #c62828;">Yijie Zhu</strong>, Zitong Yu, Wei Li, Hui Ma, Wen Li, Rui Shao, Liqiang Nie
-
-</div>
-</div>
 
 ## Collaborations
 

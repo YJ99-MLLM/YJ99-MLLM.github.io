@@ -25,13 +25,12 @@ Welcome to my academic homepage! I am currently pursuing my Ph.D. as a jointly t
 
 # 🔥 News
 
-- *2026.09*: &nbsp;🎉 **ATI-VLA** accepted to **NeurIPS 2026**! *(first author)*
-- *2026.05*: &nbsp;🎉 **UniEmo** accepted to **IEEE TIP**! *(first author)*
-- *2025.11*: &nbsp;🎉 **H-GAR** accepted to **AAAI 2026** as an **Oral** presentation! *(first author)*
-- *2025.07*: &nbsp;🎉 **EmoSym** accepted to **ACM MM 2025**! *(first author)*
+- *2026.09*: &nbsp;🎉 **ATI-VLA** accepted to **NeurIPS 2026**! 
+- *2026.05*: &nbsp;🎉 **UniEmo** accepted to **IEEE TIP**! 
+- *2025.11*: &nbsp;🎉 **H-GAR** accepted to **AAAI 2026** as an **Oral** presentation! 
+- *2025.07*: &nbsp;🎉 **EmoSym** accepted to **ACM MM 2025**! 
 - *2024.09*: &nbsp;Started my Ph.D. at **Harbin Institute of Technology, Shenzhen** and **Great Bay University**.
-- *2024.04*: &nbsp;🎉 **MENet** accepted to **IEEE TITS**! *(co-corresponding author)*
-- *2023.09*: &nbsp;🎉 **BF3D** accepted to **Image and Vision Computing**! *(first author)*
+- *2023.09*: &nbsp;🎉 **BF3D** accepted to **Image and Vision Computing**! 
 - *2023.03*: &nbsp;Joined **SenseTime** as an Algorithm Intern.
 
 # 📝 Publications

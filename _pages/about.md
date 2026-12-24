@@ -26,9 +26,7 @@ Welcome to my academic homepage! I am currently pursuing my Ph.D. as a jointly t
 # 🔥 News
 
 - *2026.09*: &nbsp;🎉 **ATI-VLA** accepted to **NeurIPS 2026**! *(first author)*
-- *2026.07*: &nbsp;🎉 **Uni-EmoAgent** accepted to **IEEE TAFFC**! *(co-first author)*
 - *2026.05*: &nbsp;🎉 **UniEmo** accepted to **IEEE TIP**! *(first author)*
-- *2026.01*: &nbsp;🎉 **CoEmoGen** accepted to **ICLR 2026**! *(co-author)*
 - *2025.11*: &nbsp;🎉 **H-GAR** accepted to **AAAI 2026** as an **Oral** presentation! *(first author)*
 - *2025.07*: &nbsp;🎉 Two papers accepted to **ACM MM 2025**: **EmoSym** *(first author)* and **Puma** *(co-author)*!
 - *2024.09*: &nbsp;Started my Ph.D. at **Harbin Institute of Technology, Shenzhen** and **Great Bay University**.

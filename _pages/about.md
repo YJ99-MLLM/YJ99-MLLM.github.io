@@ -23,16 +23,6 @@ Welcome to my academic homepage! I am currently pursuing my Ph.D. as a jointly t
 
 **Paper Submissions:** Multiple papers submitted to top-tier conferences and journals including CVPR, TIP, ICML, AAAI, etc.
 
-# 🔥 News
-
-- *2026.09*: &nbsp;🎉 **ATI-VLA** accepted to **NeurIPS 2026**! 
-- *2026.05*: &nbsp;🎉 **UniEmo** accepted to **IEEE TIP**! 
-- *2025.11*: &nbsp;🎉 **H-GAR** accepted to **AAAI 2026** as an **Oral** presentation! 
-- *2025.07*: &nbsp;🎉 **EmoSym** accepted to **ACM MM 2025**! 
-- *2024.09*: &nbsp;Started my Ph.D. at **Harbin Institute of Technology, Shenzhen** and **Great Bay University**.
-- *2023.09*: &nbsp;🎉 **BF3D** accepted to **Image and Vision Computing**! 
-- *2023.03*: &nbsp;Joined **SenseTime** as an Algorithm Intern.
-
 # 📝 Publications
 
 ## First & Co-first Author Papers
@@ -65,15 +55,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 <strong style="color: #c62828;">Yijie Zhu</strong>, Lingsen Zhang, Zitong Yu, Rui Shao, Tao Tan, Liqiang Nie
 
 **IEEE Transactions on Image Processing (CCF A Journal)**
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026, Oral</div><img src='AAAI 2026.png' alt="H-GAR" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<strong style="color: #c62828;">Yijie Zhu</strong>, Rui Shao, Ziyang Liu, Jie He, Jizhihui Liu, Jiuru Wang, Zitong Yu
-
-**AAAI Oral (CCF A Conference)**
 </div>
 </div>
 

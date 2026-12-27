@@ -68,18 +68,6 @@ Yelin Wang<sup>*</sup>, <strong style="color: #c62828;">Yijie Zhu</strong><sup>*
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IVC 2023</div><img src='BF3D.png' alt="BF3D" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-
-<strong style="color: #c62828;">Yijie Zhu</strong>, Jingming Xie, Moyun Liu, Lei Yao, Youping Chen
-
-**Image and Vision Computing (CCF C Journal)**
-</div>
-</div>
-
-
-
 ## Collaborations
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='ICLR 2026.png' alt="CoEmoGen" width="100%"></div></div>
